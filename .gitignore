@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.pyc
+venv/
+*.log
+
+# Flask uploads and storage
+backend/uploads/
+backend/storage/chain.json
+backend/storage/cases.json
+
+# Node / React
+node_modules/
+dist/
+.env
+.DS_Store
+
+# Build and IDE
+.vscode/
+.idea/
+*.bak
+*.tmp
+*.swp

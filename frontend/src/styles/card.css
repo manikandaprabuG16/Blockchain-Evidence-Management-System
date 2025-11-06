@@ -1,0 +1,7 @@
+.case-card{background:var(--card);padding:18px;border-radius:10px;cursor:pointer;box-shadow:0 6px 18px rgba(2,8,15,0.6);transition:transform .18s}
+.case-card:hover{transform:translateY(-6px)}
+.case-header{display:flex;justify-content:space-between;align-items:center}
+.case-header h3{margin:0;color:#fff}
+.pill{background:rgba(255,255,255,0.04);padding:6px 10px;border-radius:999px;color:var(--muted);font-size:0.85rem}
+.meta{margin-top:12px;color:var(--muted);font-size:0.9rem}
+.muted{color:var(--muted)}

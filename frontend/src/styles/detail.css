@@ -1,0 +1,4 @@
+.detail-container { padding: 40px; font-family: Arial, sans-serif; background: #fafafa; min-height: 100vh; }
+.back-btn { text-decoration: none; color: #007bff; margin-bottom: 10px; display: inline-block; }
+.evidence-list { list-style: none; padding: 0; }
+.evidence-list li { background: white; padding: 15px; margin: 10px 0; border-radius: 6px; box-shadow: 0 2px 4px rgba(0,0,0,0.1); }

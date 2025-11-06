@@ -1,0 +1,5 @@
+.modal-overlay{position:fixed;inset:0;background:rgba(0,0,0,0.6);display:flex;align-items:center;justify-content:center;z-index:60}
+.modal-box{width:420px;background:var(--panel);padding:20px;border-radius:10px;box-shadow:0 10px 40px rgba(2,8,15,0.7)}
+.modal-box h3{margin:0 0 10px 0}
+.modal-box input,.modal-box textarea{width:100%;padding:10px;border-radius:8px;border:1px solid rgba(255,255,255,0.03);margin-top:8px;background:transparent;color:#e6f0f7}
+.modal-actions{display:flex;gap:10px;justify-content:flex-end;margin-top:12px}
