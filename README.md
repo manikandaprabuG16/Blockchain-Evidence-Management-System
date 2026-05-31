@@ -131,7 +131,8 @@ blockchain_evidence_system/
 Server runs on → http://127.0.0.1:5000
 
 
-### 1️ Backend
+### 1️ frontend
+
 ```bash
 >>> cd frontend
 >>> npm install
